@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Console</title>
+</head>
+
+<body>
+    <script>
+        console.log("Hello World");
+
+        const bima = {
+            nama: "Bima Satria Putra",
+            umur: "16",
+            pekerjaan: "Fullstack Developer & Student",
+            sekolah: "SMKN 1 Surabaya",
+            nilai: [90, 95, 95, 95, 90],
+            alamat: {
+                jalan: "Jl. Kebraon, Kecamatan Wiyung",
+                kota: "Surabaya",
+                provinsi: "Jawa Timur"
+            }
+        }
+
+        console.log(bima);
+        console.warn("Ini adalah pesan peringatan");
+        console.error("Ini adalah pesan error");
+        console.table(bima); // harus ada data array atau object
+        console.info("Ini adalah pesan informasi");
+        console.debug("Ini adalah pesan debug");
+
+    </script>
+</body>
+
+</html>
