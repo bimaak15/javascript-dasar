@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*
+        && (AND) NILAI FALSE LEBIH DIPRIORITASKAN
+        || (OR) NILAI TRUE LEBIH DIPRIORITASKAN
+        ! (NOT) MEMBALIKKAN NILEI (TRUE MENJADI FALSE DAN SEBALIKNYA)
+        */
+
+
+        const nilaiAbsensi = 80;
+        const nilaiUjian = 76;
+
+        const lulusAbsensi = nilaiAbsensi > 75;
+        const lulusUjian = nilaiUjian > 75;
+
+        const lulus = lulusAbsensi && lulusUjian;
+
+        document.writeln("<p>" + lulus + "</p>");
+
+        if (lulus) {
+            alert("Selamat anda lulus!")
+        } else {
+            alert("Maaf anda tidak lulus!")
+        }
+
+    </script>
+</body>
+
+</html>
