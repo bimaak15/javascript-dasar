@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*
+        && (AND) NILAI FALSE LEBIH DIPRIORITASKAN
+        || (OR) NILAI TRUE LEBIH DIPRIORITASKAN
+        ! (NOT) MEMBALIKKAN NILEI (TRUE MENJADI FALSE DAN SEBALIKNYA)
+        */
+
+        // ==============================
+        // OPERATOR AND (&&)
+        // ==============================
+
+        /* const nilaiAbsensi = 80;
+        const nilaiUjian = 76;
+
+        const lulusAbsensi = nilaiAbsensi > 75;
+        const lulusUjian = nilaiUjian > 75;
+
+        const lulus = lulusAbsensi && lulusUjian;
+
+        document.writeln("<p>" + lulus + "</p>");
+
+        if (lulus) {
+            alert("Selamat anda lulus!")
+        } else {
+            alert("Maaf anda tidak lulus!")
+        } */
+
+        // ============================
+        // OPERATOR OR (||)
+        // ============================
+
+        const nilaiAkademik = 95;
+        const nilaiKehadiran = 85;
+
+        const lulusAkademik = nilaiAkademik > 75;
+        const lulusKehadiran = nilaiKehadiran > 80;
+
+        const lulusBeasiswa = lulusAkademik || lulusKehadiran;
+
+        if (lulusBeasiswa) {
+            console.log("Selamat anda mendapatkan beasiswa!")
+        } else {
+            console.log("Maaf anda tidak mendapatkan beasiswa!")
+        }
+
+        // ============================
+        // OPERATOR ELSE IF
+        // ============================
+
+        const nilai = 60;
+
+        if (nilai >= 90) {
+            console.log("Nilai anda A");
+        } else if (nilai >= 80) {
+            console.log("Nilai anda B");
+        } else if (nilai >= 70) {
+            console.log("Nilai anda C");
+        } else {
+            console.log("Nilai anda D");
+        }
+
+        // =============================
+        // PROGRAM KELULUSAN SISWA
+        // =============================
+
+        const valueUjian = 95;
+        const valueAbsensi = 85;
+
+        const acceptUjian = valueUjian >= 75;
+        const acceptAbsensi = valueAbsensi >= 80;
+
+        const accept = acceptUjian && acceptAbsensi;
+
+        if (accept) {
+            console.log("LULUS");
+        } else {
+            console.log("TIDAK LULUS");
+        }
+
+        // ============================
+        // SELEKSI KLUB PROGRAMMING
+        // ============================
+
+        const nilaiJavascript = 95;
+        const nilaiPHP = 90;
+
+        const lulusJavascript = nilaiJavascript >= 80;
+        const lulusPHP = nilaiPHP >= 75;
+
+        const lolosSeleksi = lulusJavascript || lulusPHP;
+
+        console.log("JS = " + nilaiJavascript);
+        console.log("PHP = " + nilaiPHP);
+
+        if (lolosSeleksi) {
+            console.log("SELAMAT ANDA LOLOS SELEKSI");
+        } else {
+            console.log("ANDA BELUM LOLOS SELEKSI");
+        }
+
+    </script>
+</body>
+
+</html>
