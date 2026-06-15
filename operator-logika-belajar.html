@@ -108,6 +108,41 @@
             console.log("ANDA BELUM LOLOS SELEKSI");
         }
 
+
+        // ==============================
+        // SOAL LOGIKA PASSWORD
+        // ==============================
+
+        const username = "admin";
+        const password= "12345";
+
+        const isCorrectUsername = username === "admin";
+        const isCorrectPassword = password === "12345";
+
+        const isLoggedin = isCorrectUsername && isCorrectPassword;
+
+        if (isLoggedin) {
+            console.log("Login Berhasil");
+        } else {
+            console.log("Username atau Password Salah");
+        }
+
+        // ==============================
+        // SOAL LOGIKA DISKON TOKO
+        // ==============================
+
+        const hargaBarangA = 1000;
+        const hargaBarangB = 9000;
+
+        const isTotalBelanja = parseFloat(hargaBarangA) + parseFloat(hargaBarangB);
+        const isDiscount = isTotalBelanja >= 10000;
+        
+        if (isDiscount) {
+            console.log("Anda Mendapat Diskon");
+        } else {
+            console.log("Anda Tidak Mendapat Diskon");
+        }
+
     </script>
 </body>
 
